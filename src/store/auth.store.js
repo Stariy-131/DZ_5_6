@@ -16,7 +16,7 @@ export const useAuthStore = create((set) => ({
             const response = await api.get('/api/profile');
 
             set({ user: response.data, username: response.data.username, isLoading: false, })
-        } catch (error) {
+                } catch (error) {
             console.log(error);
         } finally {
             set({ loading: false})
